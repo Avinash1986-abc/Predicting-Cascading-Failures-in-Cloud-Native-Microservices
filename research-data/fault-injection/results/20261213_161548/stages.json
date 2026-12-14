@@ -1,0 +1,30 @@
+[
+  {
+    "stage": 1,
+    "latency_ms": 0,
+    "start": 1797178548,
+    "end": 1797178578,
+    "records": 33
+  },
+  {
+    "stage": 2,
+    "latency_ms": 100,
+    "start": 1797178579,
+    "end": 1797178609,
+    "records": 33
+  },
+  {
+    "stage": 3,
+    "latency_ms": 300,
+    "start": 1797178609,
+    "end": 1797178639,
+    "records": 33
+  },
+  {
+    "stage": 4,
+    "latency_ms": 0,
+    "start": 1797178640,
+    "end": 1797178670,
+    "records": 33
+  }
+]

@@ -1,0 +1,1 @@
+prediction_time_utc,stage,injected_latency_ms,model_target_timestamp,service,anomaly_score,status,observed_features,total_features

@@ -1,0 +1,34 @@
+[
+  {
+    "stage": 1,
+    "latency_ms": 0,
+    "start": 1797221237,
+    "end": 1797221271,
+    "metric_records": 29,
+    "trace_spans": 44
+  },
+  {
+    "stage": 2,
+    "latency_ms": 100,
+    "start": 1797221273,
+    "end": 1797221310,
+    "metric_records": 27,
+    "trace_spans": 38
+  },
+  {
+    "stage": 3,
+    "latency_ms": 300,
+    "start": 1797221312,
+    "end": 1797221352,
+    "metric_records": 27,
+    "trace_spans": 54
+  },
+  {
+    "stage": 4,
+    "latency_ms": 0,
+    "start": 1797221353,
+    "end": 1797221390,
+    "metric_records": 27,
+    "trace_spans": 8
+  }
+]

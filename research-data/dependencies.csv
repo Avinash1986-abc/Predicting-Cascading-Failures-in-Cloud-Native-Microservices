@@ -1,0 +1,13 @@
+source_service,target_service,call_count,avg_duration_ms
+checkoutservice,cartservice,6,2.371
+checkoutservice,emailservice,3,6.932
+checkoutservice,paymentservice,3,3.407
+checkoutservice,productcatalogservice,7,0.706
+checkoutservice,shippingservice,6,1.105
+frontend,adservice,46,3.803
+frontend,cartservice,73,3.183
+frontend,checkoutservice,3,38.932
+frontend,currencyservice,265,8.004
+frontend,productcatalogservice,344,1.464
+frontend,recommendationservice,52,6.631
+frontend,shippingservice,16,4.648

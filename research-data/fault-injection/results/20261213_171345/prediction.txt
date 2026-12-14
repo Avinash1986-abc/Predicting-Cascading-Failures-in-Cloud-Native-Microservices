@@ -1,0 +1,18 @@
+
+GCN-GRU V2 — LATEST TIMESTAMP FORECAST ERROR
+Thresholds: service-specific validation thresholds
+Target timestamp: 1797182147
+-----------------------------------------------------------------
+adservice                    0.71635  ANOMALY CANDIDATE      observed_features=2/2
+cartservice                  0.52796  ANOMALY CANDIDATE      observed_features=2/2
+paymentservice               0.30182  NORMAL                 observed_features=2/2
+currencyservice              0.21476  NORMAL                 observed_features=2/2
+frontend                     0.10817  NORMAL                 observed_features=2/2
+emailservice                 0.05749  ANOMALY CANDIDATE      observed_features=2/2
+productcatalogservice        0.04858  NORMAL                 observed_features=2/2
+recommendationservice        0.02680  NORMAL                 observed_features=2/2
+shippingservice              0.02480  NORMAL                 observed_features=2/2
+checkoutservice              0.00555  NORMAL                 observed_features=2/2
+
+Note: Forecast-error anomaly indicator, not failure probability.
+A high score does not establish a cascading failure.
